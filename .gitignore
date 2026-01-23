@@ -1,0 +1,39 @@
+
+# Composer
+/vendor
+/web/core
+/web/modules/contrib
+/web/themes/contrib
+/web/profiles/contrib
+/web/libraries
+/drush/contrib
+
+# Drupal
+/web/sites/*/settings.php
+/web/sites/*/services.yml
+/web/sites/*/files
+/web/sites/*/private
+
+# DDEV
+/.ddev/.dbimage.conf
+/.ddev/.ddev-docker-compose-*
+/.ddev/.ssh-auth-compose-*
+/.ddev/db_snapshots
+/.ddev/.importdb*
+/.ddev/.homeadditions
+/.ddev/bash_history
+/.ddev/mysql_history
+/.ddev/traefik
+
+# Environment
+.env
+.env.local
+
+# Node
+/node_modules
+/web/themes/custom/*/node_modules
+/web/themes/custom/*/dist
+
+# OS
+.DS_Store
+Thumbs.db
