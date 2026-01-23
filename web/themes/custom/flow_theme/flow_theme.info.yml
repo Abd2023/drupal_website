@@ -1,0 +1,19 @@
+name: 'Flow Theme'
+type: theme
+description: 'A modern, component-based theme using Tailwind CSS and Vite.'
+package: Custom
+base theme: false
+core_version_requirement: ^10 || ^11
+
+libraries:
+  - flow_theme/global
+
+regions:
+  header: Header
+  content: Content
+  sidebar: Sidebar
+  footer: Footer
+
+# Enabling Single Directory Components (SDC) auto-discovery in Drupal 10.1+
+components:
+  enabled: true

@@ -1,0 +1,6 @@
+global:
+  css:
+    theme:
+      dist/style.css: {}
+  js:
+    dist/script2.js: {}
