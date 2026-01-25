@@ -1,0 +1,25 @@
+name: CTA Banner
+description: A prominent Call-to-Action section with a gradient background and animated button.
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      description: The main heading.
+      default: "Yeni projeler için hazır mısınız?"
+    description:
+      type: string
+      title: Description
+      description: Supporting text.
+      default: "Bize ulaşın ve dijital dönüşümünüzü hemen başlatın."
+    button_text:
+      type: string
+      title: Button Text
+      description: Text for the clickable button.
+      default: "Teklif Alın"
+    button_url:
+      type: string
+      title: Button URL
+      description: Link for the button.
+      default: "#contact"

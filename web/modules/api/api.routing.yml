@@ -1,0 +1,6 @@
+api.hello:
+  path: '/api/hello'
+  defaults:
+    _controller: '\Drupal\api\Controller\HelloJsonController::hello'
+  requirements:
+    _permission: 'access content'

@@ -1,30 +1,25 @@
 name: Card
-description: A versatile card component with image, title, and description.
-status: experimental
+description: A flexible card component with image, title, and link.
 props:
   type: object
   properties:
     title:
       type: string
       title: Title
-      description: The card heading.
-    description:
+      description: The heading of the card.
+    summary:
       type: string
-      title: Description
-      description: Main text content.
-    image_url:
+      title: Summary
+      description: A brief description or body text.
+    image_src:
       type: string
-      title: Image URL
-      description: Absolute or relative path to an image.
+      title: Image Source
+      description: URL for the card image.
     link_url:
       type: string
       title: Link URL
-      description: Where the card links to (optional).
+      description: Where the card links to.
     link_text:
       type: string
       title: Link Text
-      description: Text for the call to action button.
-slots:
-  content:
-    title: Content Slot
-    description: structured content if not using simple props
+      description: Text for the link button.

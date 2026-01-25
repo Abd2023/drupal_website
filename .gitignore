@@ -32,7 +32,7 @@
 # Node
 /node_modules
 /web/themes/custom/*/node_modules
-/web/themes/custom/*/dist
+
 
 # OS
 .DS_Store

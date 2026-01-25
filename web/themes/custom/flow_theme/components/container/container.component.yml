@@ -1,0 +1,26 @@
+name: Section Container
+description: A full-width section with a centered container, optional title, and background colors.
+slots:
+  content:
+    title: Content
+    description: The content to place inside the container (e.g., Grid, Cards).
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Section Title
+      description: Optional heading for the section.
+    description:
+      type: string
+      title: Section Description
+      description: Optional text below the heading.
+    background:
+      type: string
+      title: Background Color
+      description: Background color of the section.
+      enum:
+        - white
+        - gray
+        - dark
+      default: white

@@ -3,4 +3,4 @@ global:
     theme:
       dist/style.css: {}
   js:
-    dist/script2.js: {}
+    dist/app.js: {}

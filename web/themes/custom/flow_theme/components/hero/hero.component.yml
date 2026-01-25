@@ -1,0 +1,34 @@
+name: Hero
+description: A large hero section with title, subtitle, and call-to-action buttons.
+props:
+  type: object
+  properties:
+    badge_text:
+      type: string
+      title: Badge Text
+      description: The small text in the pill/badge above the title.
+    title:
+      type: string
+      title: Title
+      description: The main heading.
+    subtitle:
+      type: string
+      title: Subtitle
+      description: The description text below the heading.
+    cta_primary_text:
+      type: string
+      title: Primary CTA Text
+      description: Text for the primary button.
+    cta_primary_url:
+      type: string
+      title: Primary CTA URL
+      description: URL for the primary button.
+    cta_secondary_text:
+      type: string
+      title: Secondary CTA Text
+      description: Text for the secondary button.
+    cta_secondary_url:
+      type: string
+      title: Secondary CTA URL
+      description: URL for the secondary button.
+    # We might add image props later, but the design has it as a separate column/mockup

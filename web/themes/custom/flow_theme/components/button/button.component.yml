@@ -1,0 +1,20 @@
+name: Button
+description: A clickable button component.
+props:
+  type: object
+  properties:
+    text:
+      type: string
+      title: Text
+      description: The text inside the button.
+    url:
+      type: string
+      title: URL
+      description: The link destination.
+    type:
+      type: string
+      title: Type
+      description: Primary or Secondary style.
+      enum:
+        - primary
+        - secondary

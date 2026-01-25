@@ -1,0 +1,30 @@
+name: Site Header
+description: Global navigation header with logo and menu items.
+props:
+  type: object
+  properties:
+    site_name:
+      type: string
+      title: Site Name
+      default: "Flow"
+    menu_items:
+      type: array
+      title: Menu Items
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+            title: Link Title
+          url:
+            type: string
+            title: Link URL
+      default:
+        - title: "Ana Sayfa"
+          url: "/"
+        - title: "Hizmetler"
+          url: "#hizmetler"
+        - title: "Projeler"
+          url: "#projeler"
+        - title: "İletişim"
+          url: "#iletisim"

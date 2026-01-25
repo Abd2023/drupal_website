@@ -1,0 +1,34 @@
+{% set bg_class = 'bg-white' %}
+{% set text_class = 'text-slate-900' %}
+{% set desc_class = 'text-gray-500' %}
+
+{% if background == 'gray' %}
+  {% set bg_class = 'bg-gray-50 border-y border-gray-100' %}
+{% elseif background == 'dark' %}
+  {% set bg_class = 'bg-slate-900 text-white' %}
+  {% set text_class = 'text-white' %}
+  {% set desc_class = 'text-slate-400' %}
+{% endif %}
+
+<section class="py-24 {{ bg_class }}">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    {% if title or description %}
+    <div class="max-w-3xl mx-auto text-center mb-20">
+      {% if title %}
+        <h2 class="text-4xl font-extrabold {{ text_class }} mb-6">{{ title }}</h2>
+      {% endif %}
+      
+      {% if description %}
+        <p class="text-lg {{ desc_class }}">{{ description }}</p>
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {# This is the 'slot' where you can drop other components like your Grid #}
+    {% block content %}
+      {{ content }}
+    {% endblock %}
+    
+  </div>
+</section>

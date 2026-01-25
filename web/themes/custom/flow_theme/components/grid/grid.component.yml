@@ -1,0 +1,19 @@
+name: Basic Grid
+description: A grid layout to arrange items in columns.
+slots:
+  content:
+    title: Content
+    description: items to place inside the grid.
+props:
+  type: object
+  properties:
+    columns:
+      type: string
+      title: Columns
+      description: Number of columns on large screens.
+      default: "3"
+      enum:
+        - "1"
+        - "2"
+        - "3"
+        - "4"

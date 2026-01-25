@@ -1,0 +1,22 @@
+name: Feature Card
+description: A card with an icon, title, and description, used in feature grids.
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      description: The heading of the feature.
+    description:
+      type: string
+      title: Description
+      description: The body text describing the feature.
+    icon:
+      type: string
+      title: Icon
+      description: Select the icon to display.
+      default: speed
+      enum:
+        - speed
+        - modular
+        - secure

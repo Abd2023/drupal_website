@@ -1,0 +1,50 @@
+name: Site Footer
+description: Global footer with navigation columns and copyright.
+props:
+  type: object
+  properties:
+    copyright:
+      type: string
+      title: Copyright Text
+      default: "© 2026 Flow Theme. Tüm hakları saklıdır."
+    columns:
+      type: array
+      title: Footer Columns
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+            title: Column Title
+          links:
+            type: array
+            items:
+              type: object
+              properties:
+                text:
+                  type: string
+                url:
+                  type: string
+      default:
+        - title: "Kurumsal"
+          links:
+            - text: "Hakkımızda"
+              url: "#"
+            - text: "Kariyer"
+              url: "#"
+            - text: "İletişim"
+              url: "#"
+        - title: "Hizmetler"
+          links:
+            - text: "Web Geliştirme"
+              url: "#"
+            - text: "Mobil Uygulama"
+              url: "#"
+            - text: "UI/UX Tasarım"
+              url: "#"
+        - title: "Yasal"
+          links:
+            - text: "Gizlilik Politikası"
+              url: "#"
+            - text: "Kullanım Şartları"
+              url: "#"
